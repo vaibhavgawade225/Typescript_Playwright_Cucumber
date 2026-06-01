@@ -1,0 +1,42 @@
+{
+  "name": "orangehrm-automation-framework",
+  "version": "1.0.0",
+  "description": "Complete end-to-end automation framework for OrangeHRM Time Management using Playwright + Cucumber + BDD",
+  "author": "QA Automation Team",
+  "license": "MIT",
+  "scripts": {
+    "pretest": "node scripts/cleanup.js && npm run compile",
+    "test": "cucumber-js",
+    "test:smoke": "cucumber-js --profile smoke",
+    "test:regression": "cucumber-js --profile regression",
+    "test:negative": "cucumber-js --profile negative",
+    "test:all": "cucumber-js",
+    "compile": "tsc",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write .",
+    "report": "node generate-report.js"
+  },
+  "keywords": [
+    "automation",
+    "testing",
+    "bdd",
+    "cucumber",
+    "playwright",
+    "orangehrm"
+  ],
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@playwright/test": "^1.59.1",
+    "@types/cucumber-html-reporter": "^5.0.0",
+    "@types/node": "^25.5.2",
+    "@typescript-eslint/eslint-plugin": "^8.58.0",
+    "@typescript-eslint/parser": "^8.58.0",
+    "cucumber-html-reporter": "^7.2.0",
+    "dotenv": "^17.4.1",
+    "eslint": "^10.2.0",
+    "prettier": "^3.8.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2",
+    "winston": "^3.19.0"
+  }
+}
